@@ -82,7 +82,6 @@ namespace GTFO_VR.Core.VR_Input
             else
             {
                 SteamVR.instance.overlay.HideKeyboard();
-                SteamVR_Render.unfocusedRenderResolution = .5f;
 
                 if ( m_KeyboardRoot && m_KeyboardRoot.IsAttachedToTerminal() )
                 {
